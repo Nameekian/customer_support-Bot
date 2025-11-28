@@ -1,0 +1,10 @@
+Langgraph
+Langchain
+ipykernel
+Langchain-groq
+python-dotenv
+langchain-tavily
+
+uvicorn
+fastapi
+python-multipart

@@ -1,0 +1,19 @@
+.env
+venv
+/nodes/
+**/*__pycache__/
+**/*DS_Store/The `.gitignore` file you've provided is a configuration file for Git that specifies which files and directories should be ignored when tracking changes in your project. Here's a breakdown of what each line does:
+
+1. `.env` - Ignores the `.env` file, which typically contains environment variables and sensitive configuration.
+2. `venv/` - Ignores the `venv` directory, which is commonly used for Python virtual environments.
+3. `/nodes/` - Ignores the `nodes` directory at the root of your project.
+4. `**/*__pycache__/` - Ignores all `__pycache__` directories anywhere in the project (recursively).
+5. `**/*__pycache__/` (duplicate) - This line appears to be a duplicate of the previous line.
+
+### Notes:
+- The duplicate line (`**/*__pycache__/`) is redundant and can be removed.
+- The pattern `**/*__pycache__/` is correct for ignoring `__pycache__` directories in Python projects.
+- The trailing `/` in `venv/` and `/nodes/` indicates that these are directories, not files.
+
+### Suggested Cleaned-Up `.gitignore`:
+```gitignore
